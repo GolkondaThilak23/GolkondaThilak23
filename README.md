@@ -48,6 +48,22 @@
 
 ---
 
+# Lunch Home (https://github.com/GolkondaThilak23/Food-Hotel)
+
+A Spring Boot web application for managing hotel lunch menus, orders, and restaurant operations.
+
+## Tech Stack
+* *Backend:* Java, Spring Boot
+* *Build Tool:* Maven (mvnw)
+* *Frontend:* HTML / CSS / Templates (update as applicable)
+* *Database:* MySQL / H2 (update with your database)
+
+## Prerequisites
+* *Java Development Kit (JDK):* Version 17 or higher
+* *Maven:* Included via Maven Wrapper (./mvnw or mvnw.cmd)
+* *Git*
+
+
 ### 🥉 [Task-manager](https://github.com/GolkondaThilak23/task-manager)
 > **Developed as part of a Full Stack Developer Internship Assignment demonstrating frontend development, backend API design, authentication, database integration, and deployment readiness.**
 
