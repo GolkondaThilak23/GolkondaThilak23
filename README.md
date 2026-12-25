@@ -48,7 +48,7 @@
 
 ---
 
-### [Lunch Home] 
+### [Food Hotel] 
 (https://github.com/GolkondaThilak23/Food-Hotel)
 
 A Spring Boot web application for managing hotel lunch menus, orders, and restaurant operations.
